@@ -19,6 +19,38 @@ getting harder, so a good run stays playable instead of turning into noise.
 └──────────────────────────────────────────────────────────────────────────┘
 ```
 
+---
+
+### 🖥️ macOS / Linux
+
+No installation needed — `curses` ships with Python on macOS and Linux.
+
+```bash
+./play
+# or
+python3 game.py
+```
+
+### 🪟 Windows
+
+`curses` is not bundled with Python on Windows. Install it once before playing:
+
+```bash
+pip install windows-curses
+# if pip isn't recognised, use:
+python -m pip install windows-curses
+```
+
+Then start the game the normal way:
+
+```bash
+python game.py
+```
+
+---
+
+> No other dependencies — the game uses only the Python standard library.
+
 ## Play
 
 ```bash
@@ -30,8 +62,6 @@ Or equivalently:
 ```bash
 python3 game.py
 ```
-
-No installation and no dependencies — it uses only the Python standard library.
 
 ## Controls
 
@@ -114,30 +144,8 @@ Python 3.7+ and a terminal at least 36x14 (the sprites are two rows tall and the
 ship is five cells wide, so the field needs a little more room than before).
 Tested on macOS with the system Python 3.9.
 
-The game is built natively on `curses`, which ships with Python on **macOS and
-Linux** — so on those systems there is nothing to install. Just run it.
-
-### Windows
-
-`curses` is *not* bundled with Python on Windows, so Windows players need to add
-it once before the game will run. Open a terminal (Command Prompt or PowerShell)
-and run:
-
-```bash
-pip install windows-curses
-```
-
-If `pip` isn't recognized, use:
-
-```bash
-python -m pip install windows-curses
-```
-
-That's a one-time setup. After it finishes, start the game the normal way:
-
-```bash
-python game.py
-```
+See the **platform setup instructions** at the top of this README (just below the
+game preview) for macOS/Linux and Windows-specific steps.
 
 ### If the graphics look garbled
 
