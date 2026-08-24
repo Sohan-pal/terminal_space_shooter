@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# Launch the game. Uses the directory this script lives in, so it works from
+# anywhere: ./play, ~/games/play, or a symlink on your PATH.
+set -euo pipefail
+cd "$(dirname "$0")"
+exec python3 game.py "$@"
